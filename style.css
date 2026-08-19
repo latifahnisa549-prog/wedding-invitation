@@ -1,0 +1,840 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: #fff8fa;
+    color: #665257;
+    line-height: 1.7;
+}
+
+
+/* ================= COVER ================= */
+
+.cover {
+
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            rgba(55, 30, 38, 0.45),
+            rgba(55, 30, 38, 0.55)
+        ),
+        url("background.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    color: white;
+}
+
+
+.cover-content {
+
+    width: 90%;
+    max-width: 900px;
+
+    animation: fadeUp 1.5s ease;
+
+}
+
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+.pre-title {
+
+    font-size: 13px;
+
+    letter-spacing: 6px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.cover h1 {
+
+    font-size: clamp(55px, 10vw, 100px);
+
+    font-weight: normal;
+
+    line-height: 1;
+
+    text-shadow:
+        0 5px 20px rgba(0,0,0,.4);
+
+}
+
+
+.cover h1 span {
+
+    display: block;
+
+    font-size: 40px;
+
+    margin: 15px;
+
+}
+
+
+.cover-date {
+
+    margin: 30px 0;
+
+    letter-spacing: 5px;
+
+}
+
+
+.open-button {
+
+    border: none;
+
+    padding: 15px 30px;
+
+    border-radius: 50px;
+
+    background: white;
+
+    color: #a26975;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,.25);
+
+    transition: .3s;
+
+}
+
+
+.open-button:hover {
+
+    transform: translateY(-4px);
+
+}
+
+
+/* ================= OPENING ================= */
+
+.opening {
+
+    max-width: 750px;
+
+    margin: auto;
+
+    padding: 100px 25px;
+
+    text-align: center;
+
+}
+
+
+.ornament {
+
+    font-size: 40px;
+
+    color: #b77c88;
+
+    margin-bottom: 15px;
+
+}
+
+
+.section-label {
+
+    font-size: 12px;
+
+    letter-spacing: 4px;
+
+    color: #a66b77;
+
+    margin-bottom: 15px;
+
+}
+
+
+.opening h2 {
+
+    font-weight: normal;
+
+    font-size: 32px;
+
+    color: #72575e;
+
+    margin-bottom: 20px;
+
+}
+
+
+.opening p:last-child {
+
+    color: #7d6c71;
+
+    font-size: 15px;
+
+}
+
+
+/* ================= SECTION ================= */
+
+.section {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    padding: 90px 25px;
+
+    text-align: center;
+
+}
+
+
+.section h2 {
+
+    font-size: 42px;
+
+    font-weight: normal;
+
+    color: #735960;
+
+}
+
+
+.divider {
+
+    width: 70px;
+
+    height: 2px;
+
+    background: #c997a1;
+
+    margin: 15px auto 45px;
+
+}
+
+
+/* ================= MEMPELAI ================= */
+
+.couple {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 35px;
+
+    flex-wrap: wrap;
+
+}
+
+
+.couple-card {
+
+    width: 320px;
+
+    background: white;
+
+    padding: 30px 25px;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 12px 35px rgba(80,50,60,.10);
+
+}
+
+
+.photo-circle {
+
+    width: 230px;
+
+    height: 230px;
+
+    margin: auto;
+
+    padding: 7px;
+
+    border-radius: 50%;
+
+    background: #eedce0;
+
+}
+
+
+.photo-circle img {
+
+    width: 100%;
+
+    height: 100%;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    display: block;
+
+}
+
+
+.couple-card h3 {
+
+    font-size: 30px;
+
+    font-weight: normal;
+
+    color: #a16673;
+
+    margin-top: 20px;
+
+}
+
+
+.couple-card p {
+
+    font-size: 14px;
+
+    color: #807074;
+
+}
+
+
+.couple-card strong {
+
+    font-size: 14px;
+
+    font-weight: normal;
+
+}
+
+
+.and {
+
+    font-size: 55px;
+
+    color: #b87985;
+
+}
+
+
+/* ================= COUNTDOWN ================= */
+
+.countdown-section {
+
+    padding: 90px 20px;
+
+    text-align: center;
+
+    background: #f5e6ea;
+
+}
+
+
+#countdown {
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+}
+
+
+.count-card {
+
+    width: 120px;
+
+    height: 120px;
+
+    background: white;
+
+    border-radius: 22px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    box-shadow:
+        0 10px 30px rgba(80,50,60,.08);
+
+}
+
+
+.count-card span {
+
+    font-size: 38px;
+
+    font-weight: bold;
+
+    color: #a36773;
+
+    line-height: 1;
+
+}
+
+
+.count-card small {
+
+    margin-top: 10px;
+
+    color: #817174;
+
+}
+
+
+/* ================= EVENT ================= */
+
+.events {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    flex-wrap: wrap;
+
+}
+
+
+.event-card {
+
+    width: 310px;
+
+    background: white;
+
+    padding: 35px 25px;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 10px 30px rgba(80,50,60,.08);
+
+}
+
+
+.event-icon {
+
+    font-size: 30px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.event-card h3 {
+
+    color: #a26774;
+
+    font-size: 25px;
+
+    font-weight: normal;
+
+}
+
+
+.event-date {
+
+    margin-top: 10px;
+
+}
+
+
+.location-card {
+
+    max-width: 650px;
+
+    margin: 35px auto 0;
+
+    padding: 35px 25px;
+
+    background: white;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 10px 30px rgba(80,50,60,.08);
+
+}
+
+
+.location-card h3 {
+
+    color: #a26774;
+
+    font-size: 25px;
+
+    font-weight: normal;
+
+}
+
+
+.location-card p {
+
+    font-size: 14px;
+
+    margin: 10px 0 20px;
+
+}
+
+
+.maps-button {
+
+    display: inline-block;
+
+    padding: 12px 25px;
+
+    background: #a26774;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 30px;
+
+    font-size: 13px;
+
+    transition: .3s;
+
+}
+
+
+.maps-button:hover {
+
+    transform: translateY(-3px);
+
+}
+
+
+/* ================= GALLERY ================= */
+
+.gallery-section {
+
+    background: #fff8fa;
+
+}
+
+
+.gallery-description {
+
+    color: #806f74;
+
+    margin-bottom: 30px;
+
+}
+
+
+.gallery {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 18px;
+
+}
+
+
+.gallery-item {
+
+    height: 300px;
+
+    overflow: hidden;
+
+    border-radius: 22px;
+
+    background: #eee;
+
+    box-shadow:
+        0 8px 25px rgba(80,50,60,.10);
+
+}
+
+
+.gallery-item img {
+
+    width: 100%;
+
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    transition: .5s;
+
+}
+
+
+.gallery-item:hover img {
+
+    transform: scale(1.08);
+
+}
+
+
+/* ================= CLOSING ================= */
+
+.closing {
+
+    max-width: 750px;
+
+    margin: auto;
+
+    padding: 100px 25px;
+
+    text-align: center;
+
+}
+
+
+.closing h2 {
+
+    color: #9f6874;
+
+    font-size: 42px;
+
+    font-weight: normal;
+
+    margin-bottom: 20px;
+
+}
+
+
+.closing p {
+
+    color: #7d6c71;
+
+    font-size: 15px;
+
+}
+
+
+.closing h3 {
+
+    color: #a26774;
+
+    font-size: 28px;
+
+    font-weight: normal;
+
+    margin-top: 25px;
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 700px) {
+
+    .cover h1 {
+        font-size: 50px;
+    }
+
+    .cover h1 span {
+        font-size: 30px;
+    }
+
+    .section h2 {
+        font-size: 34px;
+    }
+
+    .couple {
+        flex-direction: column;
+    }
+
+    .and {
+        margin: -15px 0;
+    }
+
+    .photo-circle {
+        width: 200px;
+        height: 200px;
+    }
+
+    .count-card {
+        width: 75px;
+        height: 85px;
+    }
+
+    .count-card span {
+        font-size: 27px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .gallery-item {
+        height: 180px;
+    }
+
+}
+/* ==================================================
+   CHECK-IN TAMU
+   ================================================== */
+
+.checkin-section {
+    padding: 70px 20px;
+    text-align: center;
+
+    background:
+        linear-gradient(
+            rgba(255, 235, 242, 0.95),
+            rgba(255, 245, 248, 0.98)
+        );
+}
+
+
+.checkin-box {
+    max-width: 600px;
+
+    margin: auto;
+
+    padding: 45px 30px;
+
+    background: rgba(255, 255, 255, 0.96);
+
+    border-radius: 28px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+
+.checkin-icon {
+    font-size: 50px;
+
+    margin-bottom: 15px;
+}
+
+
+.checkin-box h2 {
+    margin: 10px 0;
+
+    color: #9b6475;
+
+    font-family: Georgia, serif;
+
+    font-size: 30px;
+}
+
+
+.checkin-text {
+    max-width: 480px;
+
+    margin: 20px auto 30px;
+
+    color: #777;
+
+    line-height: 1.8;
+
+    font-size: 15px;
+}
+
+
+.checkin-button {
+    display: inline-block;
+
+    padding: 15px 28px;
+
+    background: #b9788b;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 14px;
+
+    font-weight: bold;
+
+    font-size: 15px;
+
+    transition: all 0.3s ease;
+
+    box-shadow:
+        0 6px 15px rgba(185, 120, 139, 0.25);
+}
+
+
+.checkin-button:hover {
+    background: #995f72;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 20px rgba(185, 120, 139, 0.30);
+}
+
+
+
+/* ============================
+   RESPONSIVE HP
+   ============================ */
+
+@media (max-width: 600px) {
+
+    .checkin-section {
+        padding: 50px 15px;
+    }
+
+
+    .checkin-box {
+        padding: 35px 20px;
+
+        border-radius: 22px;
+    }
+
+
+    .checkin-box h2 {
+        font-size: 25px;
+    }
+
+
+    .checkin-button {
+        width: 100%;
+
+        padding: 15px;
+    }
+
+}
